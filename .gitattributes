@@ -1,0 +1,4 @@
+/docs/index.html -text -diff
+/docs/assets/* binary
+/cover.jpg binary
+/README.md text eol=lf
